@@ -1,0 +1,56 @@
+{
+  "name": "dealflow",
+  "version": "0.1.0",
+  "description": "Discord-native order management for Discord shops.",
+  "author": "PingusWasHere",
+  "license": "MIT",
+  "keywords": [
+    "discord",
+    "discord-bot",
+    "discord-js",
+    "javascript",
+    "mongodb",
+    "commerce",
+    "order-management",
+    "components-v2"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PingusWasHere/DealFlow.git"
+  },
+  "bugs": {
+    "url": "https://github.com/PingusWasHere/DealFlow/issues"
+  },
+  "homepage": "https://github.com/PingusWasHere/DealFlow#readme",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20.11.0"
+  },
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "deploy-commands": "node scripts/deploy-commands.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "discord.js": "^14.26.5",
+    "dotenv": "^17.2.0",
+    "ethers": "^6.15.0",
+    "joi": "^17.13.3",
+    "mongoose": "^8.16.4",
+    "node-cron": "^4.2.1",
+    "pino": "^9.7.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.31.0",
+    "eslint": "^9.31.0",
+    "pino-pretty": "^13.1.1",
+    "vitest": "^3.2.4"
+  },
+  "overrides": {
+    "undici": "^6.27.0"
+  }
+}
